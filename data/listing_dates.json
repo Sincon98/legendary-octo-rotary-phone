@@ -3199,6 +3199,11 @@
 "market": "KOSPI",
 "listed": "19910830"
 },
+"0175C0": {
+"name": "유캐스트",
+"market": "KOSDAQ",
+"listed": "20261130"
+},
 "017650": {
 "name": "대림제지",
 "market": "KOSDAQ",
