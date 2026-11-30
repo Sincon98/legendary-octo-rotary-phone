@@ -501,7 +501,7 @@ def robustness(data, start, end, cfg: Config, out_dir: Path):
 
     # (5) backtest-expert 평가 스크립트로 정량 판정
     _, _, _, mdd = portfolio(tr, dates, cfg.hold)
-    years = int((t1 - t0).days // 365)
+    years = int(round((t1 - t0).days / 365.25))
     n_params = 4 + (cfg.foreign != "off")             # streak, hold, min_value, min_price (+ foreign)
     args = ["--total-trades", str(base["거래수"]), "--win-rate", f"{base['승률'] * 100:.4f}",
             "--avg-win-pct", f"{base['평균수익(승)'] * 100:.4f}",
@@ -510,7 +510,9 @@ def robustness(data, start, end, cfg: Config, out_dir: Path):
             "--num-parameters", str(n_params), "--slippage-tested", "--output-dir", str(out_dir / "reports")]
     print("\n[5] backtest-expert 정량 평가")
     if EVALUATOR.exists():
-        res = subprocess.run([sys.executable, str(EVALUATOR), *args], capture_output=True, text=True)
+        env = {**os.environ, "PYTHONIOENCODING": "utf-8"}   # Windows cp949 콘솔에서 '—' 등 출력 오류 방지
+        res = subprocess.run([sys.executable, str(EVALUATOR), *args], capture_output=True,
+                             text=True, encoding="utf-8", errors="replace", env=env)
         print("    " + (res.stdout or res.stderr).strip().replace("\n", "\n    "))
         if years < 5:
             print("    ※ 검증 기간 5년 미만이면 VALIDATION_REQUIRED 가 나옵니다. --start 를 5년 이상 앞당겨 보세요.")
