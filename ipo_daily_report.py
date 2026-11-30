@@ -6,6 +6,7 @@
   python ipo_daily_report.py all                # collect + render
   python ipo_daily_report.py pending-meta       # 공모가·수요예측 정보가 없는 후보 목록 (조사 대상)
   python ipo_daily_report.py trader-check --budget 10000000   # 10종목 → trader/ 파일 → trader-risk PASS/BLOCK
+  python ipo_daily_report.py krx-check          # KRX Open API 4종 승인 상태 확인
   python ipo_daily_report.py baserate           # 과거 신규상장주에 손절·목표 규칙 적용 1개월 성과 → data/baserate.json
 
 옵션: --days 90 (상장 후 경과 일수 상한), --max-price 10000, --as-of YYYYMMDD
@@ -16,14 +17,14 @@ import argparse
 import json
 from pathlib import Path
 
-from ipo_report import baserate, collect, render, trader_bridge
+from ipo_report import baserate, collect, krx, render, trader_bridge
 
 ROOT = Path(__file__).resolve().parent
 
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["collect", "render", "all", "pending-meta", "baserate", "trader-check"])
+    ap.add_argument("cmd", choices=["collect", "render", "all", "pending-meta", "baserate", "trader-check", "krx-check"])
     ap.add_argument("--days", type=int, default=90)
     ap.add_argument("--max-price", type=float, default=10_000)
     ap.add_argument("--as-of", default=None)
@@ -56,6 +57,16 @@ def main() -> None:
             print(f"  {x['verdict']:5s} {names.get(x['symbol'], x['symbol'])}({x['symbol']}) {x['amount']} "
                   f"{'; '.join(x['reasons']) or ''}")
         print(f"PASS {r['pass']} / BLOCK {r['block']}" + ("".join(f"\n  주의: {w}" for w in r.get("warnings", []))))
+    if a.cmd == "krx-check":
+        from datetime import datetime, timedelta
+        d = datetime.now()
+        while d.weekday() >= 5:
+            d -= timedelta(days=1)
+        day = a.as_of or (d - timedelta(days=1 if d.weekday() else 3)).strftime("%Y%m%d")
+        res = krx.check(day)
+        for ep, st in res.items():
+            print(f"  {ep:24s} {st}")
+        print("KRX 사용 가능" if all(v.startswith("ok") for v in res.values()) else "KRX 미승인 → 네이버 데이터 사용")
     if a.cmd == "pending-meta":
         d, _, _ = render.load(ROOT, a.as_of)
         for c in d["candidates"]:

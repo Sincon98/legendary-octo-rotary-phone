@@ -59,6 +59,9 @@ description: 최근 상장한 코스피·코스닥 종목 중 1만원 이하 종
    `https://claude.ai/artifact/5cFRCd5LjM9LtfWtAEKgR2` 를 읽고, 같은 `url` 로 `reports/latest.html` 을 publish 한다.
    새 URL 을 만들지 않는다.
 
+5-0. **KRX 승인 확인** — `python ipo_daily_report.py krx-check`. 4개 모두 ok 가 되면 최종 보고 맨 끝에
+   "KRX Open API 승인 확인됨 — 데이터 출처 전환 가능" 한 줄을 넣는다(코드 전환은 예약 실행에서 하지 않는다).
+
 5-1. **주문 점검** — `python ipo_daily_report.py trader-check` 로 10종목 매수 제안을 trader-risk 규칙에 통과시킨다.
    BLOCK 이 있으면 그 이유를 노트의 해당 종목 `risks` 와 최종 보고에 한 줄로 적는다. 주문은 절대 넣지 않는다.
    trader 스킬 11종을 한국 종목에 쓰는 방법은 `references/trader-skills-ko.md`.

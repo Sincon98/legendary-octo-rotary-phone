@@ -80,3 +80,17 @@ def daily(market: str, bas_dd: str) -> dict[str, dict]:
             "shares": _num(r.get("LIST_SHRS")),
         }
     return out
+
+
+def check(bas_dd: str) -> dict[str, str]:
+    """4개 API 승인 상태: 'ok (N건)' 또는 KRX 오류 메시지 ('Unauthorized Key' = 키 문제, 'Unauthorized API Call' = 이용 신청 미승인)."""
+    out = {}
+    for market, eps in MARKET_EP.items():
+        for ep in eps:
+            try:
+                out[ep] = f"ok ({len(_get(ep, bas_dd))}건)"
+            except KrxError as e:
+                out[ep] = str(e).split(": ", 1)[-1]
+            except requests.RequestException as e:
+                out[ep] = f"접속 실패: {e.__class__.__name__}"
+    return out
