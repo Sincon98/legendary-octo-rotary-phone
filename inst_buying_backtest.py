@@ -513,7 +513,8 @@ def robustness(data, start, end, cfg: Config, out_dir: Path):
         env = {**os.environ, "PYTHONIOENCODING": "utf-8"}   # Windows cp949 콘솔에서 '—' 등 출력 오류 방지
         res = subprocess.run([sys.executable, str(EVALUATOR), *args], capture_output=True,
                              text=True, encoding="utf-8", errors="replace", env=env)
-        print("    " + (res.stdout or res.stderr).strip().replace("\n", "\n    "))
+        text = (res.stdout or res.stderr).strip().replace("\u2014", "-")   # cp949 에 없는 문자 치환
+        print("    " + text.replace("\n", "\n    "))
         if years < 5:
             print("    ※ 검증 기간 5년 미만이면 VALIDATION_REQUIRED 가 나옵니다. --start 를 5년 이상 앞당겨 보세요.")
     else:
