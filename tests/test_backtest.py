@@ -75,3 +75,13 @@ def test_foreign_signal_day_filter():
     data = make_data(net, [10000] * 15, frgn_a=frgn)
     sig, *_ = bt.run_backtest(data, "2024-01-01", bt.Config(foreign="signal", min_value=0))
     assert sig.empty
+
+
+def test_ticker_filter():
+    net = [-1, 1, 1, 1, -1] + [-1] * 10
+    data = make_data(net, [10000] * 15)
+    data.loc[data["ticker"] == "BBB", "inst_net"] = net  # BBB도 같은 신호
+    both, *_ = bt.run_backtest(data, "2024-01-01", bt.Config(min_value=0))
+    only_a, bench, *_ = bt.run_backtest(data, "2024-01-01", bt.Config(min_value=0, tickers=("AAA",)))
+    assert set(both["ticker"]) == {"AAA", "BBB"}
+    assert set(only_a["ticker"]) == {"AAA"}

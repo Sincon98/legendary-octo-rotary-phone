@@ -27,6 +27,7 @@ python inst_buying_backtest.py --foreign streak --compare   # 기관+외국인 �
 | `--min-inst-net` | 0 | 신호일 기관 순매수 금액 하한 |
 | `--foreign` | off | `streak`: 같은 N일 동안 기관과 외국인이 모두 매일 순매수 / `signal`: 기관 N일 연속 + 신호일에 외국인 순매수 |
 | `--compare` | - | 외국인 조건 off·signal·streak 비교표 출력 |
+| `--tickers` | 전 종목 | 특정 종목만 테스트 (예: `179880,420610`). 종목별 성과와 거래 내역을 출력합니다 |
 | `--robustness` | - | 견고성 검증 실행 (아래 참고) |
 | `--max-per-day` | 0(무제한) | 하루 편입 종목 수 상한 (순매수/거래대금 비율이 큰 순서) |
 

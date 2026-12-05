@@ -165,16 +165,20 @@ class Config:
     foreign: str = "off"           # off: 외국인 무관 / streak: N일 모두 외국인도 동시 순매수 / signal: 신호일에만 외국인 순매수
     max_per_day: int = 0           # 하루 최대 편입 종목 수 (0=제한 없음, 신호일 순매수/거래대금 비율 순)
     skip_limit_up_open: bool = True  # 진입일 시가가 상한가(+29%↑)면 체결 불가로 제외
+    tickers: tuple = ()            # 특정 종목만 테스트 (빈 값 = 전 종목)
 
 
 _WIDE_CACHE: dict = {}
 
 
 def to_wide(data: pd.DataFrame, col: str) -> pd.DataFrame:
-    key = (id(data), len(data), col)                 # 민감도 분석에서 여러 번 돌릴 때 pivot 재사용
-    if key not in _WIDE_CACHE:
-        _WIDE_CACHE[key] = data.pivot(index="date", columns="ticker", values=col).sort_index()
-    return _WIDE_CACHE[key]
+    # 민감도 분석에서 같은 data 로 여러 번 돌릴 때 pivot 재사용.
+    # id() 는 객체가 사라지면 재사용될 수 있으므로 원본 객체 자체를 함께 보관해 `is` 로 확인한다.
+    hit = _WIDE_CACHE.get(col)
+    if hit is None or hit[0] is not data:
+        hit = (data, data.pivot(index="date", columns="ticker", values=col).sort_index())
+        _WIDE_CACHE[col] = hit
+    return hit[1]
 
 
 def consecutive_streak(pos: pd.DataFrame) -> pd.DataFrame:
@@ -218,6 +222,8 @@ def run_backtest(data: pd.DataFrame, start: str, cfg: Config):
     if cfg.skip_limit_up_open:
         universe &= gap < 0.29
     universe.loc[universe.index < pd.Timestamp(start)] = False
+    if cfg.tickers:                                  # 지정 종목만 (벤치마크도 같은 종목의 무조건 진입)
+        universe.loc[:, ~universe.columns.isin(cfg.tickers)] = False
 
     def cost(g):
         return (1 + g) * (1 - cfg.slippage) * (1 - cfg.fee - cfg.tax) / ((1 + cfg.slippage) * (1 + cfg.fee)) - 1
@@ -374,6 +380,28 @@ def report(trades, bench, n_incomplete, dates, cfg: Config, start, end, out_dir:
     print(f"  누적수익률 {total:.2%} | CAGR {cagr:.2%} | MDD {eq['drawdown'].min():.2%}")
     print(f"  거래일당 평균 신호 수 {trades.groupby('entry_date').size().mean():.1f}종목, "
           f"신호 발생일 비율 {trades['entry_date'].nunique() / len(dates):.1%}")
+
+    if cfg.tickers:
+        print("\n[종목별]")
+        for t in cfg.tickers:
+            tt = trades[trades["ticker"] == t]
+            if tt.empty:
+                print(f"  {t}: 신호 없음")
+                continue
+            st = stats(tt["ret"])
+            print(f"  {t} {tt['name'].iloc[0]}: 거래 {st['거래수']}건 | 승률 {st['승률']:.2%} | "
+                  f"평균 {st['평균수익률']:+.2%} | 중앙값 {st['중앙값']:+.2%} | 합계 {tt['ret'].sum():+.2%}")
+        if len(trades) <= 200:
+            print("\n[거래 내역]")
+            view = trades[["ticker", "name", "signal_date", "entry_date", "exit_date", "entry_open", "ret"]].copy()
+            for col in ("signal_date", "entry_date", "exit_date"):
+                view[col] = view[col].dt.strftime("%Y-%m-%d")
+            view["entry_open"] = view["entry_open"].map("{:,.0f}".format)
+            view["ret"] = view["ret"].map("{:+.2%}".format)
+            view.columns = ["종목코드", "종목명", "신호일", "매수일", "매도일", "매수가", "수익률"]
+            print(view.to_string(index=False))
+        if len(trades) < 30:
+            print(f"\n  ※ 거래 {len(trades)}건은 통계적으로 판단하기엔 적습니다 (backtest-expert 최소 30건).")
 
     out_dir.mkdir(parents=True, exist_ok=True)
     trades.to_csv(out_dir / "trades.csv", index=False, encoding="utf-8-sig")
@@ -540,6 +568,7 @@ def main():
     ap.add_argument("--foreign", choices=["off", "streak", "signal"], default="off",
                     help="streak: N일 모두 기관+외국인 동시 순매수 / signal: 신호일에만 외국인 순매수")
     ap.add_argument("--compare", action="store_true", help="외국인 조건 off/signal/streak 비교표 출력")
+    ap.add_argument("--tickers", default="", help="특정 종목만 테스트, 쉼표 구분 (예: 179880,420610)")
     ap.add_argument("--robustness", action="store_true",
                     help="파라미터 민감도·비용 스트레스·연도별·표본외 검증 + backtest-expert 평가")
     ap.add_argument("--allow-limit-up-open", action="store_true", help="상한가 시가 진입도 허용")
@@ -550,11 +579,21 @@ def main():
 
     cfg = Config(a.streak, a.streak_mode, a.hold, a.fee, a.tax, a.slippage, a.min_value,
                  a.min_price, a.min_inst_net, a.foreign, a.max_per_day, not a.allow_limit_up_open)
+    cfg.tickers = tuple(t.strip().zfill(6) for t in a.tickers.split(",") if t.strip())
 
     # 연속 판정용 앞쪽 여유 + 청산용 뒤쪽은 end 까지의 데이터로 처리
     fetch_start = (pd.Timestamp(a.start) - pd.tseries.offsets.BDay(cfg.streak + 10)).strftime("%Y%m%d")
     print(f"데이터 로딩 {fetch_start} ~ {a.end} (캐시: {a.cache}/)")
     data = load_data(fetch_start, a.end, Path(a.cache), a.sleep)
+
+    for t in cfg.tickers:                            # 지정 종목의 데이터 범위 안내
+        d = data[data["ticker"] == t]
+        if d.empty:
+            print(f"  [주의] {t}: 기간 내 데이터 없음 (상장 전이거나 KOSPI/KOSDAQ 종목이 아님)")
+        else:
+            print(f"  {t} {d['name'].dropna().iloc[-1] if d['name'].notna().any() else ''}: "
+                  f"{d['date'].min():%Y-%m-%d} ~ {d['date'].max():%Y-%m-%d}, {len(d)}거래일, "
+                  f"거래대금 중앙값 {d['value'].median() / 1e8:,.1f}억 원")
 
     if a.compare:
         compare_foreign(data, a.start, cfg)
