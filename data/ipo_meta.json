@@ -247,5 +247,22 @@
    "https://news.bizwatch.co.kr/article/healthcare/2026/11/05/0001/"
   ],
   "checked": "2026-12-05"
+ },
+ "0175C0": {
+  "name": "유캐스트",
+  "ipo_price": 19000,
+  "band": "19,000~23,000 (하단 확정)",
+  "demand_competition": 173.42,
+  "lockup_commit_pct": null,
+  "lockup_note": "확약 기관 1%대(건수 기준 보도)",
+  "retail_competition": 0.5,
+  "float_pct_at_listing": null,
+  "underwriter": null,
+  "business": null,
+  "sources": [
+   "https://ibtomato.com/View.aspx?no=20170&type=1",
+   "https://www.hankyung.com/article/2026111981661"
+  ],
+  "checked": "2026-12-08"
  }
 }
