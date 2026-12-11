@@ -171,10 +171,18 @@ _WIDE_CACHE: dict = {}
 
 
 def to_wide(data: pd.DataFrame, col: str) -> pd.DataFrame:
-    key = (id(data), len(data), col)                 # 민감도 분석에서 여러 번 돌릴 때 pivot 재사용
-    if key not in _WIDE_CACHE:
-        _WIDE_CACHE[key] = data.pivot(index="date", columns="ticker", values=col).sort_index()
-    return _WIDE_CACHE[key]
+    """민감도 분석에서 여러 번 돌릴 때 pivot 재사용.
+
+    id() 는 객체가 해제되면 다른 DataFrame 에 다시 쓰일 수 있어, id 만 키로 쓰면 이전 데이터의
+    pivot 이 잘못 반환된다. 원본 객체를 함께 저장해 두고 같은 객체일 때만 재사용한다
+    (참조를 쥐고 있으므로 캐시에 남은 동안 그 id 는 재사용되지 않는다).
+    """
+    key = (id(data), col)
+    hit = _WIDE_CACHE.get(key)
+    if hit is None or hit[0] is not data or len(hit[0]) != len(data):
+        hit = (data, data.pivot(index="date", columns="ticker", values=col).sort_index())
+        _WIDE_CACHE[key] = hit
+    return hit[1]
 
 
 def consecutive_streak(pos: pd.DataFrame) -> pd.DataFrame:
