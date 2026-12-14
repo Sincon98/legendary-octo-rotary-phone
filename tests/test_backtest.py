@@ -75,3 +75,16 @@ def test_foreign_signal_day_filter():
     data = make_data(net, [10000] * 15, frgn_a=frgn)
     sig, *_ = bt.run_backtest(data, "2024-01-01", bt.Config(foreign="signal", min_value=0))
     assert sig.empty
+
+
+def test_to_wide_cache_not_reused_across_objects():
+    """id() 가 재사용돼도 다른 DataFrame 의 pivot 을 돌려주지 않는다 (순서 의존 실패의 원인)."""
+    import gc
+
+    for k in range(200):
+        d = make_data([-1, 1] * 7 + [1], [10000 + k] * 15)
+        got = bt.to_wide(d, "close")
+        want = d.pivot(index="date", columns="ticker", values="close").sort_index()
+        assert got.equals(want), f"stale pivot at iteration {k}"
+        del d, got
+        gc.collect()
