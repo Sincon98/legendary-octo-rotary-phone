@@ -454,6 +454,11 @@
 "market": "KOSPI",
 "listed": "19900103"
 },
+"0012G0": {
+"name": "다비오",
+"market": "KOSDAQ",
+"listed": "20261218"
+},
 "001340": {
 "name": "PKC",
 "market": "KOSPI",
