@@ -55,9 +55,25 @@ def to_num(v: Any) -> float | None:
 
 
 # ---------------------------------------------------------------------------
-def list_stocks(market: str, page_size: int = 100) -> list[dict]:
-    """시장 전 종목(보통주·ETF 등 포함) 현재가 목록. stockEndType == 'stock' 만 남긴다."""
-    out: list[dict] = []
+def list_stocks(market: str, page_size: int = 100, max_passes: int = 3) -> list[dict]:
+    """시장 전 종목 현재가 목록 (stockEndType == 'stock' 만).
+
+    목록은 시가총액 순으로 페이지를 나눠 주는데, 장 마감 뒤에도 대체거래소(넥스트레이드) 시간외 거래로
+    순서가 계속 바뀐다. 페이지를 넘기는 사이 순위가 바뀐 종목은 두 번 나오거나(중복) 한 번도 안 나온다(누락).
+    그래서 전체를 여러 번 받아 종목코드로 합치고, 새 코드가 더 나오지 않을 때까지(최대 max_passes) 반복한다.
+    """
+    merged: dict[str, dict] = {}
+    for n in range(max_passes):
+        got = _list_once(market, page_size)
+        new = set(got) - set(merged)
+        merged.update(got)  # 같은 코드는 나중 값(더 최신)으로
+        if n >= 1 and not new:
+            break
+    return list(merged.values())
+
+
+def _list_once(market: str, page_size: int) -> dict[str, dict]:
+    out: dict[str, dict] = {}
     page = 1
     while True:
         d = _get(f"{MOBILE}/stocks/marketValue/{market}", {"page": page, "pageSize": page_size}).json()
@@ -65,7 +81,7 @@ def list_stocks(market: str, page_size: int = 100) -> list[dict]:
         for s in rows:
             if s.get("stockEndType") != "stock":
                 continue
-            out.append(
+            out[s["itemCode"]] = (
                 {
                     "code": s["itemCode"],
                     "name": s["stockName"],
