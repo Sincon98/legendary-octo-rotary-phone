@@ -153,3 +153,29 @@ def test_trader_bridge_and_risk(tmp_path):
     trader_bridge.export(root, data, {})  # 사용자가 고친 규칙은 유지
     r = trader_bridge.risk_check(root)
     assert r["block"] == 1 and "blocked" in r["results"][0]["reasons"][0]
+
+
+def test_list_stocks_merges_pages_that_shift(monkeypatch):
+    """페이지를 넘기는 사이 순위가 바뀌어도 종목이 빠지거나 두 번 들어가지 않는다."""
+    def row(code):
+        return {"stockEndType": "stock", "itemCode": code, "stockName": code, "closePriceRaw": "1000"}
+
+    # 첫 번째 전체 조회: 1쪽을 받은 뒤 B 와 C 의 순위가 바뀌어 2쪽에 B 가 다시 나오고 C 는 빠진다.
+    snapshots = iter([
+        [row("A"), row("B")], [row("B"), row("D")],   # 1회차: B 중복, C 누락
+        [row("A"), row("C")], [row("B"), row("D")],   # 2회차: C 가 보인다
+        [row("A"), row("C")], [row("B"), row("D")],   # 3회차: 새 코드 없음
+    ])
+
+    class R:
+        def __init__(self, rows):
+            self.rows = rows
+            self.status_code = 200
+
+        def json(self):
+            return {"stocks": self.rows, "totalCount": 4}
+
+    monkeypatch.setattr(naver, "_get", lambda url, params=None, **k: R(next(snapshots)))
+    monkeypatch.setattr(naver.time, "sleep", lambda s: None)
+    got = naver.list_stocks("KOSDAQ", page_size=2)
+    assert sorted(r["code"] for r in got) == ["A", "B", "C", "D"]
