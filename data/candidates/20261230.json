@@ -1,0 +1,1825 @@
+{
+ "as_of": "20261230",
+ "generated_at": "2026-12-30T17:46:16+09:00",
+ "params": {
+  "days": 90,
+  "max_price": 10000,
+  "cutoff": "20261001"
+ },
+ "market": {
+  "코스피": {
+   "date": "20261230",
+   "close": 5177.8,
+   "chg_1d": -0.011575965363734175,
+   "ret_20d": -0.020205957710924927,
+   "above_ma20": false,
+   "above_ma50": false
+  },
+  "코스닥": {
+   "date": "20261230",
+   "close": 779.11,
+   "chg_1d": 0.022722499343659885,
+   "ret_20d": 0.06476521073634722,
+   "above_ma20": true,
+   "above_ma50": true
+  }
+ },
+ "candidates": [
+  {
+   "code": "0013Y0",
+   "name": "엠에스바이오",
+   "market": "KOSDAQ",
+   "close": 6210.0,
+   "chg_pct": 3.67,
+   "value": 13375000000.0,
+   "mcap": 168928456500.0,
+   "trade_stop": "TRADING",
+   "listed": "20261022",
+   "as_of": "20261230",
+   "industry_code": "281",
+   "pbr": 2.4,
+   "per": 16.78,
+   "eps": 370.0,
+   "price": {
+    "close": 6210.0,
+    "trading_days": 49,
+    "first_open": 16000.0,
+    "first_close": 13620.0,
+    "ipo_price": 7800.0,
+    "vs_base": -0.2038461538461539,
+    "base_kind": "공모가",
+    "vs_first_open": -0.611875,
+    "high": 19650.0,
+    "from_high": -0.683969465648855,
+    "from_low": 0.658210947930574,
+    "ma5": 5650.0,
+    "ma20": 5247.5,
+    "ret_5d": 0.07068965517241388,
+    "ret_20d": 0.17169811320754724,
+    "vol_daily": 0.08368195362995749,
+    "tv_5d": 7083537230.0,
+    "tv_ratio": 0.09087930237040498
+   },
+   "fund": {
+    "rev": [
+     [
+      "202312",
+      148.0
+     ],
+     [
+      "202412",
+      180.0
+     ],
+     [
+      "202512",
+      238.0
+     ]
+    ],
+    "op": [
+     [
+      "202312",
+      47.0
+     ],
+     [
+      "202412",
+      60.0
+     ],
+     [
+      "202512",
+      86.0
+     ]
+    ],
+    "net": [
+     [
+      "202312",
+      43.0
+     ],
+     [
+      "202412",
+      53.0
+     ],
+     [
+      "202512",
+      73.0
+     ]
+    ],
+    "q_rev": [
+     [
+      "202506",
+      60.0
+     ],
+     [
+      "202509",
+      59.0
+     ],
+     [
+      "202512",
+      69.0
+     ],
+     [
+      "202606",
+      79.0
+     ],
+     [
+      "202609",
+      80.0
+     ]
+    ],
+    "debt_ratio": 94.32
+   },
+   "flows": {
+    "days": 5,
+    "foreign_net": 181789.0,
+    "organ_net": -5344.0,
+    "foreign_ratio": 2.69
+   },
+   "plan": {
+    "entry": 6210.0,
+    "stop": 4990,
+    "stop_pct": -0.19645732689210949,
+    "target": 6730,
+    "target_pct": 0.08373590982286627,
+    "target_basis": "최근 20일 고점",
+    "rr": 0.4262295081967213,
+    "atr_pct": 0.09799861973775018
+   },
+   "meta": {
+    "name": "엠에스바이오",
+    "ipo_price": 7800,
+    "band": "6,800~7,800",
+    "demand_competition": 1096.56,
+    "lockup_commit_pct": 30.6,
+    "retail_competition": 1539,
+    "underwriter": null,
+    "business": "바이오(영업이익률 36%, 비교기업 메디톡스), 공모자금 해외 임상 투입",
+    "sources": [
+     "https://newstomato.com/ReadNews.aspx?no=1316118",
+     "https://alphasquare.co.kr/home/insight/posts/ab670c9e-7913-4d12-9c7c-a9f665a6843e"
+    ],
+    "checked": "2026-11-27"
+   },
+   "score": {
+    "total": 77.0,
+    "parts": {
+     "G": 23.0,
+     "P": 15,
+     "N": 16.0,
+     "S": 9,
+     "I": 9.0,
+     "V": 8,
+     "penalty": -3.0
+    },
+    "notes": [
+     "최근 연매출 성장률 +32%",
+     "최근 분기 매출 YoY +36%",
+     "영업이익률 36.1%",
+     "공모가 대비 -20%, 고점 대비 -68%",
+     "PER 16.8배"
+    ],
+    "flags": [
+     "일간 변동성 8% (매우 큼)"
+    ],
+    "lockups": [],
+    "rev_yoy": 0.3222222222222222,
+    "q_rev_yoy": 0.35593220338983045,
+    "psr": 7.097834306722689
+   },
+   "grade": "관심",
+   "url": "https://m.stock.naver.com/domestic/stock/0013Y0"
+  },
+  {
+   "code": "439270",
+   "name": "크리에이츠",
+   "market": "KOSDAQ",
+   "close": 5260.0,
+   "chg_pct": 0.96,
+   "value": 121000000.0,
+   "mcap": 69065798800.0,
+   "trade_stop": "TRADING",
+   "listed": "20261030",
+   "as_of": "20261230",
+   "industry_code": "317",
+   "pbr": 0.55,
+   "per": 2.72,
+   "eps": 1933.0,
+   "price": {
+    "close": 5260.0,
+    "trading_days": 43,
+    "first_open": 12000.0,
+    "first_close": 9000.0,
+    "ipo_price": 15000.0,
+    "vs_base": -0.6493333333333333,
+    "base_kind": "공모가",
+    "vs_first_open": -0.5616666666666666,
+    "high": 12700.0,
+    "from_high": -0.5858267716535432,
+    "from_low": 0.33164556962025316,
+    "ma5": 5147.0,
+    "ma20": 5015.75,
+    "ret_5d": 0.04158415841584162,
+    "ret_20d": 0.06802030456852792,
+    "vol_daily": 0.06211933435133161,
+    "tv_5d": 378470318.0,
+    "tv_ratio": 0.029109268889500647
+   },
+   "fund": {
+    "rev": [
+     [
+      "202312",
+      805.0
+     ],
+     [
+      "202412",
+      826.0
+     ],
+     [
+      "202512",
+      1042.0
+     ]
+    ],
+    "op": [
+     [
+      "202312",
+      130.0
+     ],
+     [
+      "202412",
+      15.0
+     ],
+     [
+      "202512",
+      251.0
+     ]
+    ],
+    "net": [
+     [
+      "202312",
+      71.0
+     ],
+     [
+      "202412",
+      -32.0
+     ],
+     [
+      "202512",
+      216.0
+     ]
+    ],
+    "q_rev": [
+     [
+      "202509",
+      279.0
+     ],
+     [
+      "202512",
+      348.0
+     ],
+     [
+      "202609",
+      186.0
+     ]
+    ],
+    "debt_ratio": 28.28
+   },
+   "flows": {
+    "days": 5,
+    "foreign_net": 57595.0,
+    "organ_net": 6934.0,
+    "foreign_ratio": 2.72
+   },
+   "plan": {
+    "entry": 5260.0,
+    "stop": 4580,
+    "stop_pct": -0.12927756653992395,
+    "target": 5700,
+    "target_pct": 0.08365019011406849,
+    "target_basis": "최근 20일 고점",
+    "rr": 0.6470588235294118,
+    "atr_pct": 0.0644350896252037
+   },
+   "meta": {
+    "name": "크리에이츠",
+    "ipo_price": 15000,
+    "band": "15,000~18,000 (하단)",
+    "demand_competition": 240.46,
+    "lockup_commit_pct": 0.5,
+    "lockup_note": "확약 기관 1곳",
+    "retail_competition": 6.92,
+    "float_pct_at_listing": 39.47,
+    "sources": [
+     "https://alphasquare.co.kr/home/insight/posts/4d74ba25-e481-4eaa-8259-cd229cf1dec8"
+    ],
+    "checked": "2026-11-27"
+   },
+   "score": {
+    "total": 65.0,
+    "parts": {
+     "G": 14.0,
+     "P": 15,
+     "N": 14.0,
+     "S": 10,
+     "I": 2.0,
+     "V": 10,
+     "penalty": -0.0
+    },
+    "notes": [
+     "최근 연매출 성장률 +26%",
+     "최근 분기 매출 YoY -33%",
+     "영업이익률 24.1%",
+     "공모가 대비 -65%, 고점 대비 -59%",
+     "최근 기관·외국인 동반 순매수",
+     "PER 2.7배"
+    ],
+    "flags": [],
+    "lockups": [],
+    "rev_yoy": 0.2615012106537531,
+    "q_rev_yoy": -0.33333333333333337,
+    "psr": 0.66281956621881
+   },
+   "grade": "관심",
+   "url": "https://m.stock.naver.com/domestic/stock/439270"
+  },
+  {
+   "code": "0153R0",
+   "name": "바로팜",
+   "market": "KOSDAQ",
+   "close": 6450.0,
+   "chg_pct": 3.37,
+   "value": 2934000000.0,
+   "mcap": 77447065650.0,
+   "trade_stop": "TRADING",
+   "listed": "20261111",
+   "as_of": "20261230",
+   "industry_code": "316",
+   "pbr": 1.73,
+   "per": null,
+   "eps": -1031.0,
+   "price": {
+    "close": 6450.0,
+    "trading_days": 35,
+    "first_open": 16000.0,
+    "first_close": 11740.0,
+    "ipo_price": 16400.0,
+    "vs_base": -0.6067073170731707,
+    "base_kind": "공모가",
+    "vs_first_open": -0.596875,
+    "high": 17370.0,
+    "from_high": -0.6286701208981001,
+    "from_low": 0.3109756097560976,
+    "ma5": 6194.0,
+    "ma20": 6070.5,
+    "ret_5d": 0.028708133971291794,
+    "ret_20d": 0.09693877551020402,
+    "vol_daily": 0.061930054288193044,
+    "tv_5d": 1657329786.0,
+    "tv_ratio": 0.18723471006231776
+   },
+   "fund": {
+    "rev": [
+     [
+      "202412",
+      455.0
+     ],
+     [
+      "202512",
+      967.0
+     ]
+    ],
+    "op": [
+     [
+      "202412",
+      -55.0
+     ],
+     [
+      "202512",
+      -39.0
+     ]
+    ],
+    "net": [
+     [
+      "202412",
+      -175.0
+     ],
+     [
+      "202512",
+      -97.0
+     ]
+    ],
+    "q_rev": [
+     [
+      "202509",
+      278.0
+     ],
+     [
+      "202512",
+      265.0
+     ],
+     [
+      "202609",
+      496.0
+     ]
+    ],
+    "debt_ratio": 163.85
+   },
+   "flows": {
+    "days": 5,
+    "foreign_net": 127745.0,
+    "organ_net": 90908.0,
+    "foreign_ratio": 4.19
+   },
+   "plan": {
+    "entry": 6450.0,
+    "stop": 5240,
+    "stop_pct": -0.18759689922480616,
+    "target": 7090,
+    "target_pct": 0.09922480620155039,
+    "target_basis": "최근 20일 고점",
+    "rr": 0.5289256198347108,
+    "atr_pct": 0.09335548172757474
+   },
+   "meta": {
+    "name": "바로팜",
+    "ipo_price": 16400,
+    "band": "하단 확정",
+    "demand_competition": 152.36,
+    "lockup_commit_pct": 0.03,
+    "retail_competition": 19.27,
+    "lockup_note": "환매청구권 14,760원",
+    "underwriter": "미래에셋증권",
+    "business": "약국 통합 플랫폼",
+    "sources": [
+     "https://alphasquare.co.kr/home/insight/posts/9d5214e3-3bbb-4f18-806c-724532fae9a2",
+     "https://www.medigatenews.com/news/3797261652"
+    ],
+    "checked": "2026-11-27"
+   },
+   "score": {
+    "total": 63.0,
+    "parts": {
+     "G": 25.0,
+     "P": 4,
+     "N": 14.0,
+     "S": 12,
+     "I": 0.0,
+     "V": 8,
+     "penalty": -0.0
+    },
+    "notes": [
+     "최근 연매출 성장률 +113%",
+     "최근 분기 매출 YoY +78%",
+     "영업적자(-39억) · 적자 축소",
+     "공모가 대비 -61%, 고점 대비 -63%",
+     "최근 기관·외국인 동반 순매수",
+     "PSR 0.8배"
+    ],
+    "flags": [],
+    "lockups": [],
+    "rev_yoy": 1.1252747252747253,
+    "q_rev_yoy": 0.7841726618705036,
+    "psr": 0.8009003686659772
+   },
+   "grade": "관찰",
+   "url": "https://m.stock.naver.com/domestic/stock/0153R0"
+  },
+  {
+   "code": "345290",
+   "name": "영광와이케이엠씨",
+   "market": "KOSDAQ",
+   "close": 8280.0,
+   "chg_pct": -2.47,
+   "value": 4787000000.0,
+   "mcap": 119915356680.0,
+   "trade_stop": "TRADING",
+   "listed": "20261116",
+   "as_of": "20261230",
+   "industry_code": "278",
+   "pbr": 2.6,
+   "per": 38.03,
+   "eps": 218.0,
+   "price": {
+    "close": 8280.0,
+    "trading_days": 32,
+    "first_open": 16170.0,
+    "first_close": 8850.0,
+    "ipo_price": 11000.0,
+    "vs_base": -0.2472727272727273,
+    "base_kind": "공모가",
+    "vs_first_open": -0.4879406307977736,
+    "high": 16500.0,
+    "from_high": -0.49818181818181817,
+    "from_low": 0.44250871080139365,
+    "ma5": 8314.0,
+    "ma20": 8036.0,
+    "ret_5d": -0.0383275261324042,
+    "ret_20d": 0.08235294117647052,
+    "vol_daily": 0.08250534078864405,
+    "tv_5d": 6012276196.0,
+    "tv_ratio": 0.17895023126146967
+   },
+   "fund": {
+    "rev": [
+     [
+      "202312",
+      261.0
+     ],
+     [
+      "202412",
+      371.0
+     ],
+     [
+      "202512",
+      516.0
+     ]
+    ],
+    "op": [
+     [
+      "202312",
+      -63.0
+     ],
+     [
+      "202412",
+      -47.0
+     ],
+     [
+      "202512",
+      45.0
+     ]
+    ],
+    "net": [
+     [
+      "202312",
+      -71.0
+     ],
+     [
+      "202412",
+      -81.0
+     ],
+     [
+      "202512",
+      27.0
+     ]
+    ],
+    "q_rev": [
+     [
+      "202506",
+      113.0
+     ],
+     [
+      "202509",
+      132.0
+     ],
+     [
+      "202512",
+      159.0
+     ],
+     [
+      "202606",
+      220.0
+     ],
+     [
+      "202609",
+      231.0
+     ]
+    ],
+    "debt_ratio": 147.03
+   },
+   "flows": {
+    "days": 5,
+    "foreign_net": 97995.0,
+    "organ_net": -76996.0,
+    "foreign_ratio": 1.24
+   },
+   "plan": {
+    "entry": 8280.0,
+    "stop": 6620,
+    "stop_pct": -0.20048309178743962,
+    "target": 10450,
+    "target_pct": 0.2620772946859904,
+    "target_basis": "최근 20일 고점",
+    "rr": 1.3072289156626506,
+    "atr_pct": 0.100716011042098
+   },
+   "meta": {
+    "name": "영광와이케이엠씨",
+    "ipo_price": 11000,
+    "band": "9,400~11,000",
+    "demand_competition": 1163.35,
+    "lockup_commit_pct": 7.21,
+    "lockup_note": "1개월 이상 확약 1.80%, 대부분 15일",
+    "float_pct_at_listing": 34.9,
+    "float_pct_1m": 47.12,
+    "float_pct_3m": 52.82,
+    "underwriter": "대신증권",
+    "sources": [
+     "https://newstomato.com/ReadNews.aspx?no=1319338",
+     "https://alphasquare.co.kr/home/insight/posts/77f165b6-9552-40b6-8d0f-34d24a4c9655"
+    ],
+    "checked": "2026-11-27"
+   },
+   "score": {
+    "total": 58.0,
+    "parts": {
+     "G": 23.0,
+     "P": 12,
+     "N": 10.0,
+     "S": 9,
+     "I": 5.0,
+     "V": 2,
+     "penalty": -3.0
+    },
+    "notes": [
+     "최근 연매출 성장률 +39%",
+     "최근 분기 매출 YoY +75%",
+     "영업이익 흑자전환",
+     "영업이익률 8.7%",
+     "공모가 대비 -25%, 고점 대비 -50%",
+     "PER 38.0배"
+    ],
+    "flags": [
+     "일간 변동성 8% (매우 큼)"
+    ],
+    "lockups": [],
+    "rev_yoy": 0.39083557951482484,
+    "q_rev_yoy": 0.75,
+    "psr": 2.3239410209302327
+   },
+   "grade": "관찰",
+   "url": "https://m.stock.naver.com/domestic/stock/345290"
+  },
+  {
+   "code": "359410",
+   "name": "영광",
+   "market": "KOSDAQ",
+   "close": 7200.0,
+   "chg_pct": -0.41,
+   "value": 496000000.0,
+   "mcap": 65206533600.0,
+   "trade_stop": "TRADING",
+   "listed": "20261102",
+   "as_of": "20261230",
+   "industry_code": "291",
+   "pbr": 1.36,
+   "per": 4.68,
+   "eps": 1538.0,
+   "price": {
+    "close": 7200.0,
+    "trading_days": 42,
+    "first_open": 21350.0,
+    "first_close": 20100.0,
+    "ipo_price": 17000.0,
+    "vs_base": -0.5764705882352941,
+    "base_kind": "공모가",
+    "vs_first_open": -0.6627634660421546,
+    "high": 37400.0,
+    "from_high": -0.8074866310160428,
+    "from_low": 0.31868131868131866,
+    "ma5": 6790.0,
+    "ma20": 6646.0,
+    "ret_5d": 0.07462686567164178,
+    "ret_20d": 0.03896103896103886,
+    "vol_daily": 0.07016610824765802,
+    "tv_5d": 1060442444.0,
+    "tv_ratio": 0.061734851876276614
+   },
+   "fund": {
+    "rev": [
+     [
+      "202312",
+      1183.0
+     ],
+     [
+      "202412",
+      1403.0
+     ],
+     [
+      "202512",
+      1131.0
+     ]
+    ],
+    "op": [
+     [
+      "202312",
+      32.0
+     ],
+     [
+      "202412",
+      139.0
+     ],
+     [
+      "202512",
+      123.0
+     ]
+    ],
+    "net": [
+     [
+      "202312",
+      22.0
+     ],
+     [
+      "202412",
+      97.0
+     ],
+     [
+      "202512",
+      103.0
+     ]
+    ],
+    "q_rev": [
+     [
+      "202506",
+      301.0
+     ],
+     [
+      "202509",
+      230.0
+     ],
+     [
+      "202512",
+      284.0
+     ],
+     [
+      "202606",
+      255.0
+     ],
+     [
+      "202609",
+      317.0
+     ]
+    ],
+    "debt_ratio": 456.07
+   },
+   "flows": {
+    "days": 5,
+    "foreign_net": 59142.0,
+    "organ_net": 8804.0,
+    "foreign_ratio": 3.33
+   },
+   "plan": {
+    "entry": 7200.0,
+    "stop": 6160,
+    "stop_pct": -0.1444444444444445,
+    "target": 7800,
+    "target_pct": 0.08333333333333326,
+    "target_basis": "최근 20일 고점",
+    "rr": 0.5769230769230769,
+    "atr_pct": 0.07202380952380952
+   },
+   "meta": {
+    "name": "영광",
+    "ipo_price": 17000,
+    "band": null,
+    "demand_competition": 1000.07,
+    "lockup_commit_pct": 0.87,
+    "retail_competition": null,
+    "float_pct_at_listing": 24.74,
+    "underwriter": null,
+    "business": null,
+    "sources": [
+     "https://alphasquare.co.kr/home/insight/posts/cedda4f8-e751-4f66-8567-6d7256a354ff",
+     "https://alphasquare.co.kr/home/insight/posts/d7808bb6-b4bb-4202-801f-527b63097e98"
+    ],
+    "checked": "2026-12-05"
+   },
+   "score": {
+    "total": 55.0,
+    "parts": {
+     "G": 3.0,
+     "P": 13,
+     "N": 14.0,
+     "S": 12,
+     "I": 5.0,
+     "V": 10,
+     "penalty": -2.0
+    },
+    "notes": [
+     "최근 연매출 성장률 -19%",
+     "최근 분기 매출 YoY +38%",
+     "영업이익률 10.9%",
+     "공모가 대비 -58%, 고점 대비 -81%",
+     "최근 기관·외국인 동반 순매수",
+     "PER 4.7배"
+    ],
+    "flags": [
+     "부채비율 456%"
+    ],
+    "lockups": [],
+    "rev_yoy": -0.19387027797576617,
+    "q_rev_yoy": 0.37826086956521743,
+    "psr": 0.5765387586206897
+   },
+   "grade": "관찰",
+   "url": "https://m.stock.naver.com/domestic/stock/359410"
+  },
+  {
+   "code": "271160",
+   "name": "하나에어로",
+   "market": "KOSDAQ",
+   "close": 7810.0,
+   "chg_pct": 2.36,
+   "value": 54776000000.0,
+   "mcap": 138471018840.0,
+   "trade_stop": "TRADING",
+   "listed": "20261120",
+   "as_of": "20261230",
+   "industry_code": "284",
+   "pbr": 2.6,
+   "per": 28.71,
+   "eps": 272.0,
+   "price": {
+    "close": 7810.0,
+    "trading_days": 28,
+    "first_open": 10130.0,
+    "first_close": 5670.0,
+    "ipo_price": 5700.0,
+    "vs_base": 0.37017543859649127,
+    "base_kind": "공모가",
+    "vs_first_open": -0.2290227048371175,
+    "high": 11300.0,
+    "from_high": -0.30884955752212384,
+    "from_low": 1.0285714285714285,
+    "ma5": 7690.0,
+    "ma20": 7429.5,
+    "ret_5d": -0.09396751740139209,
+    "ret_20d": 0.12536023054755052,
+    "vol_daily": 0.12379782386084874,
+    "tv_5d": 42114505870.0,
+    "tv_ratio": 0.8789835122550126
+   },
+   "fund": {
+    "rev": [
+     [
+      "202312",
+      146.0
+     ],
+     [
+      "202412",
+      323.0
+     ],
+     [
+      "202512",
+      333.0
+     ]
+    ],
+    "op": [
+     [
+      "202312",
+      8.0
+     ],
+     [
+      "202412",
+      29.0
+     ],
+     [
+      "202512",
+      50.0
+     ]
+    ],
+    "net": [
+     [
+      "202312",
+      2.0
+     ],
+     [
+      "202412",
+      12.0
+     ],
+     [
+      "202512",
+      24.0
+     ]
+    ],
+    "q_rev": [
+     [
+      "202509",
+      83.0
+     ],
+     [
+      "202512",
+      53.0
+     ],
+     [
+      "202609",
+      101.0
+     ]
+    ],
+    "debt_ratio": 305.25
+   },
+   "flows": {
+    "days": 5,
+    "foreign_net": -41813.0,
+    "organ_net": -90945.0,
+    "foreign_ratio": 0.53
+   },
+   "plan": {
+    "entry": 7810.0,
+    "stop": 6240,
+    "stop_pct": -0.2010243277848912,
+    "target": 9790,
+    "target_pct": 0.2535211267605635,
+    "target_basis": "최근 20일 고점",
+    "rr": 1.2611464968152866,
+    "atr_pct": 0.12118163526614231
+   },
+   "meta": {
+    "name": "하나에어로다이내믹스",
+    "ipo_price": 5700,
+    "band": "4,700~5,700",
+    "demand_competition": 1051.38,
+    "lockup_commit_pct": 4.16,
+    "lockup_note": "확약의 3/4이 15일",
+    "sources": [
+     "https://www.newstomato.com/ReadNews.aspx?no=1319906",
+     "https://alphasquare.co.kr/home/insight/posts/6acaf2b4-a14c-46a7-80e1-cfc2e5c3ba9d"
+    ],
+    "checked": "2026-11-27"
+   },
+   "score": {
+    "total": 54.0,
+    "parts": {
+     "G": 12.0,
+     "P": 13,
+     "N": 18.0,
+     "S": 6,
+     "I": 5.0,
+     "V": 5,
+     "penalty": -5.0
+    },
+    "notes": [
+     "최근 연매출 성장률 +3%",
+     "최근 분기 매출 YoY +22%",
+     "영업이익률 15.0%",
+     "공모가 대비 +37%, 고점 대비 -31%",
+     "PER 28.7배"
+    ],
+    "flags": [
+     "일간 변동성 12% (매우 큼)",
+     "부채비율 305%"
+    ],
+    "lockups": [],
+    "rev_yoy": 0.030959752321981338,
+    "q_rev_yoy": 0.2168674698795181,
+    "psr": 4.158288854054054
+   },
+   "grade": "관찰",
+   "url": "https://m.stock.naver.com/domestic/stock/271160"
+  },
+  {
+   "code": "495910",
+   "name": "이에스티",
+   "market": "KOSDAQ",
+   "close": 3770.0,
+   "chg_pct": -1.57,
+   "value": 384000000.0,
+   "mcap": 53798654000.0,
+   "trade_stop": "TRADING",
+   "listed": "20261104",
+   "as_of": "20261230",
+   "industry_code": "269",
+   "pbr": 0.96,
+   "per": 20.38,
+   "eps": 185.0,
+   "price": {
+    "close": 3770.0,
+    "trading_days": 40,
+    "first_open": 15890.0,
+    "first_close": 9870.0,
+    "ipo_price": 12400.0,
+    "vs_base": -0.6959677419354839,
+    "base_kind": "공모가",
+    "vs_first_open": -0.76274386406545,
+    "high": 20700.0,
+    "from_high": -0.8178743961352657,
+    "from_low": 0.23202614379084974,
+    "ma5": 3661.0,
+    "ma20": 3752.75,
+    "ret_5d": 0.012080536912751683,
+    "ret_20d": -0.041931385006353294,
+    "vol_daily": 0.06528737050319802,
+    "tv_5d": 429215004.0,
+    "tv_ratio": 0.04128812900677743
+   },
+   "fund": {
+    "rev": [
+     [
+      "202312",
+      219.0
+     ],
+     [
+      "202412",
+      294.0
+     ],
+     [
+      "202512",
+      354.0
+     ]
+    ],
+    "op": [
+     [
+      "202312",
+      -7.0
+     ],
+     [
+      "202412",
+      -26.0
+     ],
+     [
+      "202512",
+      -1.0
+     ]
+    ],
+    "net": [
+     [
+      "202312",
+      -24.0
+     ],
+     [
+      "202412",
+      -75.0
+     ],
+     [
+      "202512",
+      20.0
+     ]
+    ],
+    "q_rev": [
+     [
+      "202509",
+      65.0
+     ],
+     [
+      "202512",
+      94.0
+     ],
+     [
+      "202609",
+      68.0
+     ]
+    ],
+    "debt_ratio": 284.02
+   },
+   "flows": {
+    "days": 5,
+    "foreign_net": 29496.0,
+    "organ_net": -29068.0,
+    "foreign_ratio": 1.88
+   },
+   "plan": {
+    "entry": 3770.0,
+    "stop": 3165,
+    "stop_pct": -0.16047745358090182,
+    "target": 4465,
+    "target_pct": 0.18435013262599464,
+    "target_basis": "최근 20일 고점",
+    "rr": 1.1487603305785123,
+    "atr_pct": 0.08023872679045092
+   },
+   "meta": {
+    "name": "이에스티",
+    "ipo_price": 12400,
+    "band": "10,600~12,400",
+    "demand_competition": 630.1,
+    "lockup_commit_pct": null,
+    "retail_competition": 28.95,
+    "float_pct_at_listing": 37.7,
+    "business": "소부장 기술특례",
+    "sources": [
+     "https://alphasquare.co.kr/home/insight/posts/6bea2859-2e11-4080-9554-847bd6c28335"
+    ],
+    "checked": "2026-11-27"
+   },
+   "score": {
+    "total": 49.0,
+    "parts": {
+     "G": 17.0,
+     "P": 4,
+     "N": 14.0,
+     "S": 5,
+     "I": 4.0,
+     "V": 5,
+     "penalty": -0.0
+    },
+    "notes": [
+     "최근 연매출 성장률 +20%",
+     "최근 분기 매출 YoY +5%",
+     "영업적자(-1억) · 적자 축소",
+     "공모가 대비 -70%, 고점 대비 -82%",
+     "PER 20.4배"
+    ],
+    "flags": [],
+    "lockups": [],
+    "rev_yoy": 0.20408163265306123,
+    "q_rev_yoy": 0.04615384615384621,
+    "psr": 1.519735988700565
+   },
+   "grade": "보류",
+   "url": "https://m.stock.naver.com/domestic/stock/495910"
+  },
+  {
+   "code": "493260",
+   "name": "옵토닉스",
+   "market": "KOSDAQ",
+   "close": 7620.0,
+   "chg_pct": 0.53,
+   "value": 793000000.0,
+   "mcap": 72892920000.0,
+   "trade_stop": "TRADING",
+   "listed": "20261117",
+   "as_of": "20261230",
+   "industry_code": "284",
+   "pbr": 3.14,
+   "per": 19.19,
+   "eps": 397.0,
+   "price": {
+    "close": 7620.0,
+    "trading_days": 31,
+    "first_open": 31000.0,
+    "first_close": 17470.0,
+    "ipo_price": 12000.0,
+    "vs_base": -0.365,
+    "base_kind": "공모가",
+    "vs_first_open": -0.7541935483870967,
+    "high": 34850.0,
+    "from_high": -0.7813486370157819,
+    "from_low": 0.14414414414414423,
+    "ma5": 7238.0,
+    "ma20": 7784.5,
+    "ret_5d": 0.01195219123505975,
+    "ret_20d": -0.1806451612903226,
+    "vol_daily": 0.08010024495025606,
+    "tv_5d": 1274138618.0,
+    "tv_ratio": 0.07579964969336107
+   },
+   "fund": {
+    "rev": [
+     [
+      "202312",
+      196.0
+     ],
+     [
+      "202412",
+      248.0
+     ],
+     [
+      "202512",
+      256.0
+     ]
+    ],
+    "op": [
+     [
+      "202312",
+      37.0
+     ],
+     [
+      "202412",
+      14.0
+     ],
+     [
+      "202512",
+      36.0
+     ]
+    ],
+    "net": [
+     [
+      "202312",
+      53.0
+     ],
+     [
+      "202412",
+      25.0
+     ],
+     [
+      "202512",
+      29.0
+     ]
+    ],
+    "q_rev": [
+     [
+      "202506",
+      54.0
+     ],
+     [
+      "202509",
+      64.0
+     ],
+     [
+      "202512",
+      66.0
+     ],
+     [
+      "202606",
+      72.0
+     ],
+     [
+      "202609",
+      66.0
+     ]
+    ],
+    "debt_ratio": 152.42
+   },
+   "flows": {
+    "days": 5,
+    "foreign_net": 9109.0,
+    "organ_net": -27114.0,
+    "foreign_ratio": 3.34
+   },
+   "plan": {
+    "entry": 7620.0,
+    "stop": 6380,
+    "stop_pct": -0.1627296587926509,
+    "target": 9900,
+    "target_pct": 0.29921259842519676,
+    "target_basis": "최근 20일 고점",
+    "rr": 1.8387096774193548,
+    "atr_pct": 0.08080239970003748
+   },
+   "meta": {
+    "name": "옵토닉스",
+    "ipo_price": 12000,
+    "band": null,
+    "demand_competition": 1201.81,
+    "lockup_commit_pct": 5.62,
+    "lockup_note": "1개월 이상 0.98%, 주관사 22,000주 6개월 보유",
+    "retail_competition": 1343.32,
+    "float_pct_at_listing": 9.76,
+    "underwriter": "한국투자증권",
+    "business": "방산 광학부품 (매출 89%가 한화에어로스페이스)",
+    "sources": [
+     "https://alphasquare.co.kr/home/insight/posts/ff77997d-63fe-4b41-a636-38466c6a89af",
+     "https://alphasquare.co.kr/home/insight/posts/52832615-8ee3-4fcf-83fe-665c59db8b92"
+    ],
+    "checked": "2026-12-05"
+   },
+   "score": {
+    "total": 48.0,
+    "parts": {
+     "G": 8.0,
+     "P": 13,
+     "N": 10.0,
+     "S": 7,
+     "I": 5.0,
+     "V": 8,
+     "penalty": -3.0
+    },
+    "notes": [
+     "최근 연매출 성장률 +3%",
+     "최근 분기 매출 YoY +3%",
+     "영업이익률 14.1%",
+     "공모가 대비 -36%, 고점 대비 -78%",
+     "PER 19.2배"
+    ],
+    "flags": [
+     "일간 변동성 8% (매우 큼)"
+    ],
+    "lockups": [],
+    "rev_yoy": 0.032258064516129004,
+    "q_rev_yoy": 0.03125,
+    "psr": 2.8473796875
+   },
+   "grade": "보류",
+   "url": "https://m.stock.naver.com/domestic/stock/493260"
+  },
+  {
+   "code": "0175C0",
+   "name": "유캐스트",
+   "market": "KOSDAQ",
+   "close": 7590.0,
+   "chg_pct": 1.07,
+   "value": 1698000000.0,
+   "mcap": 44514666900.0,
+   "trade_stop": "TRADING",
+   "listed": "20261130",
+   "as_of": "20261230",
+   "industry_code": "294",
+   "pbr": 5.8,
+   "per": null,
+   "eps": -917.0,
+   "price": {
+    "close": 7590.0,
+    "trading_days": 22,
+    "first_open": 14050.0,
+    "first_close": 13830.0,
+    "ipo_price": 19000.0,
+    "vs_base": -0.6005263157894737,
+    "base_kind": "공모가",
+    "vs_first_open": -0.4597864768683274,
+    "high": 17500.0,
+    "from_high": -0.5662857142857143,
+    "from_low": 0.07507082152974509,
+    "ma5": 7530.0,
+    "ma20": 9355.5,
+    "ret_5d": -0.11019929660023442,
+    "ret_20d": -0.4061032863849765,
+    "vol_daily": 0.04814771979753012,
+    "tv_5d": 1929895534.0,
+    "tv_ratio": 0.22320948321692008
+   },
+   "fund": {
+    "rev": [
+     [
+      "202312",
+      29.0
+     ],
+     [
+      "202412",
+      41.0
+     ],
+     [
+      "202512",
+      59.0
+     ]
+    ],
+    "op": [
+     [
+      "202312",
+      -23.0
+     ],
+     [
+      "202412",
+      -8.0
+     ],
+     [
+      "202512",
+      -18.0
+     ]
+    ],
+    "net": [
+     [
+      "202312",
+      -28.0
+     ],
+     [
+      "202412",
+      -32.0
+     ],
+     [
+      "202512",
+      -36.0
+     ]
+    ],
+    "q_rev": [
+     [
+      "202509",
+      19.0
+     ],
+     [
+      "202512",
+      21.0
+     ],
+     [
+      "202609",
+      22.0
+     ]
+    ],
+    "debt_ratio": -240.91
+   },
+   "flows": {
+    "days": 5,
+    "foreign_net": -46968.0,
+    "organ_net": -76098.0,
+    "foreign_ratio": 2.1
+   },
+   "plan": {
+    "entry": 7590.0,
+    "stop": 6140,
+    "stop_pct": -0.19104084321475623,
+    "target": 9360,
+    "target_pct": 0.23320158102766797,
+    "target_basis": "20일 평균가",
+    "rr": 1.2206896551724138,
+    "atr_pct": 0.09495576886881234
+   },
+   "meta": {
+    "name": "유캐스트",
+    "ipo_price": 19000,
+    "band": "19,000~23,000 (하단 확정)",
+    "demand_competition": 173.42,
+    "lockup_commit_pct": null,
+    "lockup_note": "확약 기관 1%대(건수 기준 보도)",
+    "retail_competition": 0.5,
+    "float_pct_at_listing": null,
+    "underwriter": null,
+    "business": null,
+    "sources": [
+     "https://ibtomato.com/View.aspx?no=20170&type=1",
+     "https://www.hankyung.com/article/2026111981661"
+    ],
+    "checked": "2026-12-08"
+   },
+   "score": {
+    "total": 33.0,
+    "parts": {
+     "G": 22.0,
+     "P": 1,
+     "N": 8.0,
+     "S": 3,
+     "I": 0.0,
+     "V": 2,
+     "penalty": -3.0
+    },
+    "notes": [
+     "최근 연매출 성장률 +44%",
+     "최근 분기 매출 YoY +16%",
+     "영업적자(-18억)",
+     "공모가 대비 -60%, 고점 대비 -57%",
+     "PSR 7.5배"
+    ],
+    "flags": [
+     "보호예수 1개월 해제 2026-12-30 (D-0)",
+     "상장 전 결산 자본잠식(공모로 해소됐는지 확인)"
+    ],
+    "lockups": [
+     {
+      "months": 1,
+      "date": "2026-12-30",
+      "days_left": 0
+     }
+    ],
+    "rev_yoy": 0.4390243902439024,
+    "q_rev_yoy": 0.1578947368421053,
+    "psr": 7.5448587966101694
+   },
+   "grade": "보류",
+   "url": "https://m.stock.naver.com/domestic/stock/0175C0"
+  },
+  {
+   "code": "493410",
+   "name": "넥스아이",
+   "market": "KOSDAQ",
+   "close": 6490.0,
+   "chg_pct": 3.02,
+   "value": 40286000000.0,
+   "mcap": 297535601110.0,
+   "trade_stop": "TRADING",
+   "listed": "20261112",
+   "as_of": "20261230",
+   "industry_code": "286",
+   "pbr": 2.59,
+   "per": null,
+   "eps": -3485.0,
+   "price": {
+    "close": 6490.0,
+    "trading_days": 34,
+    "first_open": 7620.0,
+    "first_close": 4800.0,
+    "ipo_price": 8000.0,
+    "vs_base": -0.18874999999999997,
+    "base_kind": "공모가",
+    "vs_first_open": -0.1482939632545932,
+    "high": 7900.0,
+    "from_high": -0.1784810126582278,
+    "from_low": 1.1278688524590166,
+    "ma5": 5892.0,
+    "ma20": 4759.5,
+    "ret_5d": 0.07272727272727275,
+    "ret_20d": 0.5657418576598312,
+    "vol_daily": 0.09191302815801933,
+    "tv_5d": 18451297112.0,
+    "tv_ratio": 0.7313885208413824
+   },
+   "fund": {
+    "rev": [
+     [
+      "202412",
+      141.0
+     ],
+     [
+      "202512",
+      51.0
+     ]
+    ],
+    "op": [
+     [
+      "202412",
+      18.0
+     ],
+     [
+      "202512",
+      -165.0
+     ]
+    ],
+    "net": [
+     [
+      "202412",
+      -91.0
+     ],
+     [
+      "202512",
+      -528.0
+     ]
+    ],
+    "q_rev": [
+     [
+      "202506",
+      50.0
+     ],
+     [
+      "202512",
+      0.0
+     ]
+    ],
+    "debt_ratio": -171.46
+   },
+   "flows": {
+    "days": 5,
+    "foreign_net": 227745.0,
+    "organ_net": 51430.0,
+    "foreign_ratio": 2.91
+   },
+   "plan": {
+    "entry": 6490.0,
+    "stop": 5190,
+    "stop_pct": -0.20030816640986138,
+    "target": 7380,
+    "target_pct": 0.13713405238828957,
+    "target_basis": "최근 20일 고점",
+    "rr": 0.6846153846153846,
+    "atr_pct": 0.12079022672243012
+   },
+   "meta": {
+    "name": "넥스아이",
+    "ipo_price": 8000,
+    "band": "10,500~13,000 (하단 미만 확정)",
+    "demand_competition": 66.58,
+    "lockup_commit_pct": 0.06,
+    "retail_competition": null,
+    "float_pct_at_listing": null,
+    "underwriter": null,
+    "business": "바이오(기술이전 기반 기술특례)",
+    "sources": [
+     "https://alphasquare.co.kr/home/insight/posts/724b471b-f9ed-4a4b-96db-6366880a7b65",
+     "https://news.bizwatch.co.kr/article/healthcare/2026/11/05/0001/"
+    ],
+    "checked": "2026-12-05"
+   },
+   "score": {
+    "total": 29.0,
+    "parts": {
+     "G": 0.0,
+     "P": 1,
+     "N": 16.0,
+     "S": 15,
+     "I": 0.0,
+     "V": 0,
+     "penalty": -3.0
+    },
+    "notes": [
+     "최근 연매출 성장률 -64%",
+     "영업적자(-165억)",
+     "공모가 대비 -19%, 고점 대비 -18%",
+     "최근 기관·외국인 동반 순매수",
+     "PSR 58.3배"
+    ],
+    "flags": [
+     "일간 변동성 9% (매우 큼)",
+     "상장 전 결산 자본잠식(공모로 해소됐는지 확인)"
+    ],
+    "lockups": [],
+    "rev_yoy": -0.6382978723404256,
+    "q_rev_yoy": null,
+    "psr": 58.340313943137254
+   },
+   "grade": "보류",
+   "url": "https://m.stock.naver.com/domestic/stock/493410"
+  }
+ ],
+ "above_price": [
+  {
+   "code": "0158J0",
+   "name": "제논",
+   "market": "KOSDAQ",
+   "close": 50100.0,
+   "chg_pct": 29.79,
+   "value": 107121000000.0,
+   "mcap": 696234690000.0,
+   "trade_stop": "TRADING",
+   "listed": "20261224"
+  },
+  {
+   "code": "0159M0",
+   "name": "엠디에스코리아",
+   "market": "KOSDAQ",
+   "close": 11660.0,
+   "chg_pct": 2.46,
+   "value": 30719000000.0,
+   "mcap": 82669400000.0,
+   "trade_stop": "TRADING",
+   "listed": "20261223"
+  },
+  {
+   "code": "273940",
+   "name": "데스틴파워",
+   "market": "KOSDAQ",
+   "close": 12070.0,
+   "chg_pct": 10.84,
+   "value": 283946000000.0,
+   "mcap": 173487239750.0,
+   "trade_stop": "TRADING",
+   "listed": "20261222"
+  },
+  {
+   "code": "480200",
+   "name": "인터엑스",
+   "market": "KOSDAQ",
+   "close": 18190.0,
+   "chg_pct": 21.67,
+   "value": 294459000000.0,
+   "mcap": 253909698880.0,
+   "trade_stop": "TRADING",
+   "listed": "20261221"
+  },
+  {
+   "code": "0012G0",
+   "name": "다비오",
+   "market": "KOSDAQ",
+   "close": 17970.0,
+   "chg_pct": 9.11,
+   "value": 195084000000.0,
+   "mcap": 150967245870.0,
+   "trade_stop": "TRADING",
+   "listed": "20261218"
+  },
+  {
+   "code": "0091L0",
+   "name": "엔키화이트햇",
+   "market": "KOSDAQ",
+   "close": 115700.0,
+   "chg_pct": 5.66,
+   "value": 437063000000.0,
+   "mcap": 1226236499800.0,
+   "trade_stop": "TRADING",
+   "listed": "20261211"
+  },
+  {
+   "code": "498150",
+   "name": "엠비디",
+   "market": "KOSDAQ",
+   "close": 10310.0,
+   "chg_pct": 8.53,
+   "value": 12256000000.0,
+   "mcap": 147868473780.0,
+   "trade_stop": "TRADING",
+   "listed": "20261124"
+  },
+  {
+   "code": "471800",
+   "name": "에이엘로봇",
+   "market": "KOSDAQ",
+   "close": 30950.0,
+   "chg_pct": 2.15,
+   "value": 49722000000.0,
+   "mcap": 373804443600.0,
+   "trade_stop": "TRADING",
+   "listed": "20261118"
+  },
+  {
+   "code": "0162D0",
+   "name": "동원파츠",
+   "market": "KOSDAQ",
+   "close": 20850.0,
+   "chg_pct": -4.36,
+   "value": 7937000000.0,
+   "mcap": 193300662750.0,
+   "trade_stop": "TRADING",
+   "listed": "20261110"
+  },
+  {
+   "code": "0147B0",
+   "name": "래블업",
+   "market": "KOSDAQ",
+   "close": 23100.0,
+   "chg_pct": 21.01,
+   "value": 23805000000.0,
+   "mcap": 336473190900.0,
+   "trade_stop": "TRADING",
+   "listed": "20261103"
+  },
+  {
+   "code": "420610",
+   "name": "인텔리빅스",
+   "market": "KOSDAQ",
+   "close": 10980.0,
+   "chg_pct": 1.29,
+   "value": 4094000000.0,
+   "mcap": 124462779840.0,
+   "trade_stop": "TRADING",
+   "listed": "20261030"
+  },
+  {
+   "code": "0053F0",
+   "name": "티앤이코리아",
+   "market": "KOSDAQ",
+   "close": 28500.0,
+   "chg_pct": 9.62,
+   "value": 10822000000.0,
+   "mcap": 323506236000.0,
+   "trade_stop": "TRADING",
+   "listed": "20261029"
+  },
+  {
+   "code": "0015M0",
+   "name": "디티에스",
+   "market": "KOSDAQ",
+   "close": 13630.0,
+   "chg_pct": 16.3,
+   "value": 6267000000.0,
+   "mcap": 202838048050.0,
+   "trade_stop": "TRADING",
+   "listed": "20261023"
+  },
+  {
+   "code": "0158S0",
+   "name": "엘리스",
+   "market": "KOSDAQ",
+   "close": 53500.0,
+   "chg_pct": 2.49,
+   "value": 15909000000.0,
+   "mcap": 595394224000.0,
+   "trade_stop": "TRADING",
+   "listed": "20261020"
+  },
+  {
+   "code": "179880",
+   "name": "멜콘",
+   "market": "KOSDAQ",
+   "close": 10090.0,
+   "chg_pct": -2.42,
+   "value": 1892000000.0,
+   "mcap": 127134000000.0,
+   "trade_stop": "TRADING",
+   "listed": "20261015"
+  },
+  {
+   "code": "468670",
+   "name": "브릴스",
+   "market": "KOSDAQ",
+   "close": 15600.0,
+   "chg_pct": 0.06,
+   "value": 6506000000.0,
+   "mcap": 177272924400.0,
+   "trade_stop": "TRADING",
+   "listed": "20261001"
+  }
+ ],
+ "excluded": [
+  {
+   "code": "0227D0",
+   "name": "우리투자제1호스팩",
+   "market": "KOSDAQ",
+   "close": 1861.0,
+   "chg_pct": -0.16,
+   "value": 84000000.0,
+   "mcap": 12747850000.0,
+   "trade_stop": "TRADING",
+   "listed": "20261214",
+   "reason": "스팩"
+  },
+  {
+   "code": "0231Y0",
+   "name": "신영스팩12호",
+   "market": "KOSDAQ",
+   "close": 1885.0,
+   "chg_pct": -0.16,
+   "value": 51000000.0,
+   "mcap": 11979175000.0,
+   "trade_stop": "TRADING",
+   "listed": "20261203",
+   "reason": "스팩"
+  },
+  {
+   "code": "0222E0",
+   "name": "아이엠스팩1호",
+   "market": "KOSDAQ",
+   "close": 1875.0,
+   "chg_pct": 0.16,
+   "value": 75000000.0,
+   "mcap": 9825000000.0,
+   "trade_stop": "TRADING",
+   "listed": "20261104",
+   "reason": "스팩"
+  },
+  {
+   "code": "0127E0",
+   "name": "한화플러스제6호스팩",
+   "market": "KOSDAQ",
+   "close": 1883.0,
+   "chg_pct": -0.05,
+   "value": 24000000.0,
+   "mcap": 12070030000.0,
+   "trade_stop": "TRADING",
+   "listed": "20261030",
+   "reason": "스팩"
+  },
+  {
+   "code": "0205H0",
+   "name": "에스케이증권제14호기업인수목적",
+   "market": "KOSDAQ",
+   "close": 1876.0,
+   "chg_pct": 0.11,
+   "value": 66000000.0,
+   "mcap": 12512920000.0,
+   "trade_stop": "TRADING",
+   "listed": "20261027",
+   "reason": "스팩"
+  }
+ ]
+}
